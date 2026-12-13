@@ -80,7 +80,7 @@ thiserror = "2"
 tempfile = "3"
 tera = "2"
 testcontainers = "0.29"
-testcontainers-modules = { version = "0.15", features = ["mysql", "postgres"] }
+testcontainers-modules = { version = "0.16", features = ["mysql", "postgres"] }
 tokio = { version = "1", features = ["macros", "rt-multi-thread", "signal", "fs", "time"] }
 tokio-stream = "0.1"
 tokio-util = { version = "0.7", features = ["io"] }
