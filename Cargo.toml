@@ -124,7 +124,7 @@ crabcloud-trash = { path = "crates/crabcloud-trash" }
 crabcloud-users = { path = "crates/crabcloud-users" }
 crabcloud-versions = { path = "crates/crabcloud-versions" }
 crabcloud-zip = { path = "crates/crabcloud-zip" }
-email_address = "0.2"
+email_address = "0.3"
 rpassword = "7"
 assert_cmd = "2"
 
