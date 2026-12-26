@@ -125,7 +125,7 @@ crabcloud-users = { path = "crates/crabcloud-users" }
 crabcloud-versions = { path = "crates/crabcloud-versions" }
 crabcloud-zip = { path = "crates/crabcloud-zip" }
 email_address = "0.3"
-rpassword = "7"
+rpassword = "8"
 assert_cmd = "2"
 
 # Dioxus 0.7 fullstack. Sub-features `server` and `web` are mutually exclusive
