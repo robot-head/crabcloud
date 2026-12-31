@@ -44,7 +44,7 @@ chrono = { version = "0.4", default-features = false, features = ["serde", "cloc
 clap = { version = "4.5", features = ["derive", "env"] }
 cookie = { version = "0.18", features = ["percent-encode"] }
 dashmap = "6"
-figment = { version = "0.10", features = ["toml", "env"] }
+figment = { version = "0.11", features = ["toml", "env"] }
 futures = "0.3"
 gloo-net = "0.8"
 gloo-timers = { version = "0.4", features = ["futures"] }
